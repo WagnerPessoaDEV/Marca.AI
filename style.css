@@ -1,0 +1,55 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+input, select, button {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+}
+
+button {
+    background: #ff4081;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+header {
+    background: #ff4081;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav {
+    background: #333;
+    padding: 10px;
+}
+
+nav button {
+    background: #555;
+    margin: 5px;
+}
+
+.tela {
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.produto {
+    background: white;
+    padding: 10px;
+    margin: 10px;
+}

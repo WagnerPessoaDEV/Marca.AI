@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MARCA AÍ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login-screen" class="container">
+    <h1>MARCA AÍ</h1>
+    <p>Digite seu nome para continuar</p>
+    <input type="text" id="nome" placeholder="Seu nome">
+    <button onclick="entrar()">Entrar</button>
+</div>
+
+<!-- SISTEMA -->
+<div id="app" class="hidden">
+
+    <header>
+        <h2 id="boasVindas"></h2>
+        <button onclick="sair()">Sair</button>
+    </header>
+
+    <nav>
+        <button onclick="mostrar('agendamento')">Agendar</button>
+        <button onclick="mostrar('servicos')">Serviços</button>
+        <button onclick="mostrar('loja')">Loja</button>
+        <button onclick="mostrar('admin')">Admin</button>
+    </nav>
+
+    <!-- AGENDAMENTO -->
+    <section id="agendamento" class="tela">
+        <h3>Novo Agendamento</h3>
+        <input type="date" id="data">
+        <input type="time" id="hora">
+        <select id="servico">
+            <option>Corte</option>
+            <option>Unhas</option>
+            <option>Sobrancelha</option>
+            <option>Cílios</option>
+        </select>
+        <button onclick="agendar()">Salvar</button>
+
+        <h4>Meus Agendamentos</h4>
+        <ul id="listaAgendamentos"></ul>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="tela hidden">
+        <h3>Serviços</h3>
+        <ul>
+            <li>Corte de cabelo</li>
+            <li>Manicure e Pedicure</li>
+            <li>Extensão de cílios</li>
+            <li>Design de sobrancelha</li>
+        </ul>
+    </section>
+
+    <!-- LOJA -->
+    <section id="loja" class="tela hidden">
+        <h3>Loja</h3>
+        <div class="produto">
+            <p>Shampoo Profissional</p>
+            <button>Comprar</button>
+        </div>
+        <div class="produto">
+            <p>Kit Manicure</p>
+            <button>Comprar</button>
+        </div>
+    </section>
+
+    <!-- ADMIN -->
+    <section id="admin" class="tela hidden">
+        <h3>Painel Administrativo</h3>
+        <p>Todos os agendamentos:</p>
+        <ul id="adminLista"></ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
